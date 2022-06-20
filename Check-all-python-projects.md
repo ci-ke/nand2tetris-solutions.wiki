@@ -16,5 +16,7 @@ mypy.exe --strict projects/11/make.py projects/11/JackCompiler
 mypy.exe --strict projects/12/make.py
 mypy.exe --strict copy_solutions.py
 
+git status
+
 pause
 ```
